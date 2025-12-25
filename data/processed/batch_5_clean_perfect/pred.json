@@ -1,0 +1,11 @@
+{
+  "partition": "train",
+  "groundtruth": {
+    "batch_5_clean_perfect-bib-7": "arxiv-7"
+  },
+  "prediction": {
+    "batch_5_clean_perfect-bib-7": [
+      "arxiv-7"
+    ]
+  }
+}

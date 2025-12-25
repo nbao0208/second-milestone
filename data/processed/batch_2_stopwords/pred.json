@@ -1,0 +1,17 @@
+{
+  "partition": "validation",
+  "groundtruth": {
+    "batch_2_stopwords-bib-3": "arxiv-3",
+    "batch_2_stopwords-bib-4": "arxiv-4"
+  },
+  "prediction": {
+    "batch_2_stopwords-bib-3": [
+      "arxiv-3",
+      "arxiv-4"
+    ],
+    "batch_2_stopwords-bib-4": [
+      "arxiv-4",
+      "arxiv-3"
+    ]
+  }
+}

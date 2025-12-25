@@ -1,0 +1,12 @@
+bib_id,candidate_arxiv_id,title_levenshtein,title_jaccard,author_levenshtein,author_jaccard,common_words_title,label
+batch_5_clean_perfect-bib-7,arxiv-7,1.0,1.0,0.45,0.16666666666666666,2,1
+batch_3_no_match-bib-5,arxiv-99,0.17543859649122806,0.0,0.6666666666666666,0.3333333333333333,0,0
+batch_2_stopwords-bib-3,arxiv-3,1.0,1.0,1.0,1.0,4,1
+batch_2_stopwords-bib-3,arxiv-4,0.32727272727272727,0.0,0.8571428571428571,0.5,0,0
+batch_2_stopwords-bib-4,arxiv-3,0.32727272727272727,0.0,0.8571428571428571,0.5,0,0
+batch_2_stopwords-bib-4,arxiv-4,1.0,1.0,1.0,1.0,2,1
+batch_1_latex_mess-bib-1,arxiv-1,0.8571428571428571,0.75,1.0,1.0,3,1
+batch_1_latex_mess-bib-1,arxiv-2,0.20512820512820512,0.0,0.8571428571428571,0.5,0,0
+batch_1_latex_mess-bib-2,arxiv-1,0.15384615384615385,0.0,0.8571428571428571,0.5,0,0
+batch_1_latex_mess-bib-2,arxiv-2,0.7586206896551724,0.6666666666666666,1.0,1.0,2,0
+batch_4_author_format-bib-6,arxiv-6,1.0,1.0,0.631578947368421,1.0,2,1

@@ -1,0 +1,16 @@
+{
+  "partition": "train",
+  "groundtruth": {
+    "batch_1_latex_mess-bib-1": "arxiv-1"
+  },
+  "prediction": {
+    "batch_1_latex_mess-bib-1": [
+      "arxiv-1",
+      "arxiv-2"
+    ],
+    "batch_1_latex_mess-bib-2": [
+      "arxiv-2",
+      "arxiv-1"
+    ]
+  }
+}
