@@ -59,13 +59,16 @@ def load_and_clean_data(bib_ref_path, refs_path):
         dict: Dictionary chứa dữ liệu đã làm sạch gồm 2 key chính:
               'cleaned_bibs' và 'cleaned_refs'
     """
-    
-    # 1. Đọc dữ liệu từ file
-    with open(bib_ref_path, 'r', encoding='utf-8') as f:
-        bib_data = json.load(f)
-        
-    with open(refs_path, 'r', encoding='utf-8') as f:
-        ref_data = json.load(f)
+    try:
+        # 1. Đọc dữ liệu từ file
+        with open(bib_ref_path, 'r', encoding='utf-8') as f:
+            bib_data = json.load(f)
+            
+        with open(refs_path, 'r', encoding='utf-8') as f:
+            ref_data = json.load(f)
+    except Exception as e:
+        print(f"Error reading files: {e}")
+        return None
         
     cleaned_data = {
         "cleaned_bibs": {},
